@@ -1,0 +1,42 @@
+{
+  "id": "evening-exhale",
+  "title": "Evening Exhale",
+  "goal": "Signal the body to rest",
+  "category": "sleep",
+  "yogaPoses": [
+    "Child Pose",
+    "Forward Fold",
+    "Reclined Bound Angle",
+    "Legs Up the Wall"
+  ],
+  "breathwork": "Four-Seven-Eight Breath",
+  "cannabisProfile": "Sleep-oriented profile with grounding terpene notes",
+  "terpenes": [
+    "Myrcene",
+    "Linalool"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 30,
+  "journalPrompt": "What can be completed by being set down?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "anxious",
+      "heavy"
+    ],
+    "energyRange": [
+      1,
+      2
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "sleep"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "hips-and-hamstrings",
+  "title": "Hips and Hamstrings",
+  "goal": "Create space after training",
+  "category": "recover",
+  "yogaPoses": [
+    "Half Split",
+    "Lizard",
+    "Pigeon",
+    "Supine Hamstring Stretch"
+  ],
+  "breathwork": "Extended Exhale Breath",
+  "cannabisProfile": "Body-focused hybrid profile for post-movement care",
+  "terpenes": [
+    "Myrcene",
+    "Linalool"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 32,
+  "journalPrompt": "What effort are you ready to release?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "heavy",
+      "calm"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "recover"
+  }
+}

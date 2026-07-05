@@ -1,0 +1,42 @@
+{
+  "id": "steady-lens",
+  "title": "Steady Lens",
+  "goal": "Reduce scattered attention",
+  "category": "focus",
+  "yogaPoses": [
+    "Cat-Cow",
+    "Tabletop Balance",
+    "Puppy Pose",
+    "Supine Twist"
+  ],
+  "breathwork": "Four-Seven-Eight Breath",
+  "cannabisProfile": "Low-THC or CBD-forward profile for steadiness",
+  "terpenes": [
+    "Linalool",
+    "Myrcene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 24,
+  "journalPrompt": "What distraction is asking for compassion?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "restless",
+      "heavy"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": false,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "focused",
+      "grounded"
+    ],
+    "category": "focus"
+  }
+}

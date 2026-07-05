@@ -1,0 +1,42 @@
+{
+  "id": "neck-shoulder-reset",
+  "title": "Neck Shoulder Reset",
+  "goal": "Unwind desk tension",
+  "category": "recover",
+  "yogaPoses": [
+    "Neck Rolls",
+    "Eagle Arms",
+    "Thread the Needle",
+    "Supported Fish"
+  ],
+  "breathwork": "Sighing Breath",
+  "cannabisProfile": "Balanced profile with anti-tension terpene notes",
+  "terpenes": [
+    "Caryophyllene",
+    "Linalool"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 21,
+  "journalPrompt": "Where are you carrying more than necessary?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "heavy",
+      "calm"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "recover"
+  }
+}

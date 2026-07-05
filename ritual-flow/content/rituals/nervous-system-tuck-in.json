@@ -1,0 +1,42 @@
+{
+  "id": "nervous-system-tuck-in",
+  "title": "Nervous System Tuck In",
+  "goal": "Downshift gently",
+  "category": "sleep",
+  "yogaPoses": [
+    "Constructive Rest",
+    "Knees to Chest",
+    "Reclined Pigeon",
+    "Savasana"
+  ],
+  "breathwork": "Coherent Breathing",
+  "cannabisProfile": "Low-dose calming profile with floral aromatics",
+  "terpenes": [
+    "Linalool",
+    "Bisabolol"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 25,
+  "journalPrompt": "What does safety feel like tonight?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "anxious",
+      "heavy"
+    ],
+    "energyRange": [
+      1,
+      2
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "sleep"
+  }
+}

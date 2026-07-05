@@ -1,0 +1,42 @@
+{
+  "id": "afterglow-recovery",
+  "title": "Afterglow Recovery",
+  "goal": "Integrate exertion and rest",
+  "category": "recover",
+  "yogaPoses": [
+    "Constructive Rest",
+    "Supine Twist",
+    "Happy Baby",
+    "Savasana"
+  ],
+  "breathwork": "Body Scan Breath",
+  "cannabisProfile": "Low-dose body profile for gentle recovery",
+  "terpenes": [
+    "Myrcene",
+    "Humulene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 26,
+  "journalPrompt": "What did your body do well today?",
+  "premium": true,
+  "tags": {
+    "moods": [
+      "heavy",
+      "calm"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "recover"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "story-spine",
+  "title": "Story Spine",
+  "goal": "Find narrative flow",
+  "category": "creativity",
+  "yogaPoses": [
+    "Cat-Cow",
+    "Thread the Needle",
+    "Crescent Lunge",
+    "Half Lord of the Fishes"
+  ],
+  "breathwork": "Wave Breath",
+  "cannabisProfile": "Clear creative profile with pine and citrus notes",
+  "terpenes": [
+    "Pinene",
+    "Limonene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 27,
+  "journalPrompt": "What is the first line?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "creative",
+      "restless"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "inspired",
+      "focused"
+    ],
+    "category": "creativity"
+  }
+}

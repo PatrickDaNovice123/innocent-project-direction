@@ -1,0 +1,42 @@
+{
+  "id": "clear-channel",
+  "title": "Clear Channel",
+  "goal": "Find one steady point",
+  "category": "focus",
+  "yogaPoses": [
+    "Easy Seat",
+    "Neck Rolls",
+    "Thread the Needle",
+    "Seated Twist"
+  ],
+  "breathwork": "Box Breathing",
+  "cannabisProfile": "Focus-friendly profile with pine and pepper notes",
+  "terpenes": [
+    "Pinene",
+    "Caryophyllene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 20,
+  "journalPrompt": "What can wait until later?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "restless",
+      "heavy"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": false,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "focused",
+      "grounded"
+    ],
+    "category": "focus"
+  }
+}

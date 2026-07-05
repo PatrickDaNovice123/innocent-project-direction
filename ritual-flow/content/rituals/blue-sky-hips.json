@@ -1,0 +1,42 @@
+{
+  "id": "blue-sky-hips",
+  "title": "Blue Sky Hips",
+  "goal": "Loosen stuck thinking",
+  "category": "creativity",
+  "yogaPoses": [
+    "Malasana",
+    "Pigeon",
+    "Lizard",
+    "Happy Baby"
+  ],
+  "breathwork": "Open-Mouth Exhale",
+  "cannabisProfile": "Low-dose euphoric profile for relaxed ideation",
+  "terpenes": [
+    "Limonene",
+    "Ocimene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 29,
+  "journalPrompt": "What wants more room?",
+  "premium": true,
+  "tags": {
+    "moods": [
+      "creative",
+      "restless"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "inspired",
+      "focused"
+    ],
+    "category": "creativity"
+  }
+}

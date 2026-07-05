@@ -1,0 +1,42 @@
+{
+  "id": "lights-low",
+  "title": "Lights Low",
+  "goal": "Close the day softly",
+  "category": "sleep",
+  "yogaPoses": [
+    "Seated Forward Fold",
+    "Butterfly",
+    "Supported Twist",
+    "Yoga Nidra Rest"
+  ],
+  "breathwork": "Counting Back Breath",
+  "cannabisProfile": "Very low-dose evening profile; avoid stimulating terpenes",
+  "terpenes": [
+    "Linalool",
+    "Myrcene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 40,
+  "journalPrompt": "What are you grateful to leave unfinished?",
+  "premium": true,
+  "tags": {
+    "moods": [
+      "anxious",
+      "heavy"
+    ],
+    "energyRange": [
+      1,
+      2
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "sleep"
+  }
+}

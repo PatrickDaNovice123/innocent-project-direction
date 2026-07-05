@@ -1,0 +1,42 @@
+{
+  "id": "morning-spark",
+  "title": "Morning Spark",
+  "goal": "Wake the body gently",
+  "category": "energize",
+  "yogaPoses": [
+    "Sun Breaths",
+    "Chair Pose",
+    "Crescent Lunge",
+    "Standing Twist"
+  ],
+  "breathwork": "Three-Part Breath",
+  "cannabisProfile": "Uplifting, low-dose profile with citrus-forward terpenes",
+  "terpenes": [
+    "Limonene",
+    "Pinene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 18,
+  "journalPrompt": "What would make today feel alive?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "calm",
+      "heavy"
+    ],
+    "energyRange": [
+      3,
+      5
+    ],
+    "painFriendly": false,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "energized",
+      "inspired"
+    ],
+    "category": "energize"
+  }
+}
