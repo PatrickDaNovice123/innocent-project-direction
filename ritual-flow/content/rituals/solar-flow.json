@@ -1,0 +1,42 @@
+{
+  "id": "solar-flow",
+  "title": "Solar Flow",
+  "goal": "Build warmth without strain",
+  "category": "energize",
+  "yogaPoses": [
+    "Sun Salutation A",
+    "Warrior II",
+    "Triangle",
+    "Wide Fold"
+  ],
+  "breathwork": "Victorious Breath",
+  "cannabisProfile": "Balanced hybrid profile for light body energy",
+  "terpenes": [
+    "Pinene",
+    "Caryophyllene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 30,
+  "journalPrompt": "Where does confidence live in your body?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "calm",
+      "heavy"
+    ],
+    "energyRange": [
+      3,
+      5
+    ],
+    "painFriendly": false,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "energized",
+      "inspired"
+    ],
+    "category": "energize"
+  }
+}

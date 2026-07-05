@@ -1,0 +1,42 @@
+{
+  "id": "soft-landing",
+  "title": "Soft Landing",
+  "goal": "Ease sore muscles",
+  "category": "recover",
+  "yogaPoses": [
+    "Supported Child Pose",
+    "Low Lunge",
+    "Reclined Pigeon",
+    "Legs Up the Wall"
+  ],
+  "breathwork": "Coherent Breathing",
+  "cannabisProfile": "CBD-forward or balanced profile for body ease",
+  "terpenes": [
+    "Myrcene",
+    "Caryophyllene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 35,
+  "journalPrompt": "What part of you is asking for recovery?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "heavy",
+      "calm"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "recover"
+  }
+}

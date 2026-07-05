@@ -1,0 +1,42 @@
+{
+  "id": "bright-start",
+  "title": "Bright Start",
+  "goal": "Move from fog to momentum",
+  "category": "energize",
+  "yogaPoses": [
+    "Cat-Cow",
+    "Down Dog",
+    "Low Lunge",
+    "Half Split"
+  ],
+  "breathwork": "Bellows Breath",
+  "cannabisProfile": "Sativa-leaning profile with clear, bright aromatics",
+  "terpenes": [
+    "Terpinolene",
+    "Limonene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 22,
+  "journalPrompt": "Name one small action that creates momentum.",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "calm",
+      "heavy"
+    ],
+    "energyRange": [
+      3,
+      5
+    ],
+    "painFriendly": false,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "energized",
+      "inspired"
+    ],
+    "category": "energize"
+  }
+}

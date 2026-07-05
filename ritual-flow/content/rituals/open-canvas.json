@@ -1,0 +1,42 @@
+{
+  "id": "open-canvas",
+  "title": "Open Canvas",
+  "goal": "Invite imaginative movement",
+  "category": "creativity",
+  "yogaPoses": [
+    "Sun Breaths",
+    "Skandasana",
+    "Wild Thing Prep",
+    "Seated Twist"
+  ],
+  "breathwork": "Lion Breath",
+  "cannabisProfile": "Bright profile for playful idea generation",
+  "terpenes": [
+    "Limonene",
+    "Terpinolene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 33,
+  "journalPrompt": "What would you make if nobody judged it?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "creative",
+      "restless"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "inspired",
+      "focused"
+    ],
+    "category": "creativity"
+  }
+}

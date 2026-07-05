@@ -1,0 +1,42 @@
+{
+  "id": "slow-return",
+  "title": "Slow Return",
+  "goal": "Ease back into presence",
+  "category": "anxiety-relief",
+  "yogaPoses": [
+    "Child Pose",
+    "Tabletop Rocking",
+    "Low Lunge",
+    "Forward Fold"
+  ],
+  "breathwork": "Coherent Breathing",
+  "cannabisProfile": "Gentle profile with soft floral notes",
+  "terpenes": [
+    "Linalool",
+    "Nerolidol"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 19,
+  "journalPrompt": "What is one thing you can do slowly?",
+  "premium": true,
+  "tags": {
+    "moods": [
+      "anxious",
+      "restless"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "grounded",
+      "relaxed"
+    ],
+    "category": "anxiety-relief"
+  }
+}

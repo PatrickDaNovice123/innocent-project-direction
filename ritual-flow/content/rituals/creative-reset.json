@@ -1,0 +1,42 @@
+{
+  "id": "creative-reset",
+  "title": "Creative Reset",
+  "goal": "Unlock ideas",
+  "category": "creativity",
+  "yogaPoses": [
+    "Cat-Cow",
+    "Low Lunge",
+    "Pigeon",
+    "Twist"
+  ],
+  "breathwork": "Box Breathing (4-4-4-4)",
+  "cannabisProfile": "Sativa-leaning hybrid, low dose",
+  "terpenes": [
+    "Limonene",
+    "Pinene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 25,
+  "journalPrompt": "What idea have you been avoiding? Write it in one sentence, then expand.",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "creative",
+      "restless"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "inspired",
+      "focused"
+    ],
+    "category": "creativity"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "quick-rise",
+  "title": "Quick Rise",
+  "goal": "Reset energy between tasks",
+  "category": "energize",
+  "yogaPoses": [
+    "Mountain Pose",
+    "Forward Fold",
+    "Plank",
+    "Sphinx"
+  ],
+  "breathwork": "Energizing Breath Count",
+  "cannabisProfile": "Low-dose daytime profile with clean focus",
+  "terpenes": [
+    "Limonene",
+    "Humulene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 12,
+  "journalPrompt": "What deserves your first yes today?",
+  "premium": true,
+  "tags": {
+    "moods": [
+      "calm",
+      "heavy"
+    ],
+    "energyRange": [
+      3,
+      5
+    ],
+    "painFriendly": false,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "energized",
+      "inspired"
+    ],
+    "category": "energize"
+  }
+}

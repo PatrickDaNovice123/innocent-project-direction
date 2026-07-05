@@ -1,0 +1,42 @@
+{
+  "id": "steady-heart",
+  "title": "Steady Heart",
+  "goal": "Reduce urgency",
+  "category": "anxiety-relief",
+  "yogaPoses": [
+    "Easy Seat",
+    "Cat-Cow",
+    "Puppy Pose",
+    "Legs Up the Wall"
+  ],
+  "breathwork": "Extended Exhale Breath",
+  "cannabisProfile": "Low-THC calming profile; avoid high-dose stimulation",
+  "terpenes": [
+    "Linalool",
+    "Myrcene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 28,
+  "journalPrompt": "What is true right now, not feared?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "anxious",
+      "restless"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "grounded",
+      "relaxed"
+    ],
+    "category": "anxiety-relief"
+  }
+}

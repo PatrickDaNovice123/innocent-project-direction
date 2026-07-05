@@ -1,0 +1,42 @@
+{
+  "id": "moon-melt",
+  "title": "Moon Melt",
+  "goal": "Move slowly toward bed",
+  "category": "sleep",
+  "yogaPoses": [
+    "Cat-Cow",
+    "Puppy Pose",
+    "Supported Bridge",
+    "Supine Twist"
+  ],
+  "breathwork": "Left Nostril Breathing",
+  "cannabisProfile": "Indica-leaning or CBD-forward profile for evening ease",
+  "terpenes": [
+    "Myrcene",
+    "Nerolidol"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 35,
+  "journalPrompt": "What did today teach you?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "anxious",
+      "heavy"
+    ],
+    "energyRange": [
+      1,
+      2
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "relaxed",
+      "grounded"
+    ],
+    "category": "sleep"
+  }
+}

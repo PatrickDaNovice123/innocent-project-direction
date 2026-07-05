@@ -1,0 +1,42 @@
+{
+  "id": "deep-work-flow",
+  "title": "Deep Work Flow",
+  "goal": "Prepare for uninterrupted work",
+  "category": "focus",
+  "yogaPoses": [
+    "Child Pose",
+    "Low Lunge",
+    "Half Split",
+    "Eagle Arms"
+  ],
+  "breathwork": "Alternate Nostril Breath",
+  "cannabisProfile": "Balanced hybrid profile for calm concentration",
+  "terpenes": [
+    "Pinene",
+    "Linalool"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 28,
+  "journalPrompt": "What is the single outcome for this session?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "restless",
+      "heavy"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": false,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "focused",
+      "grounded"
+    ],
+    "category": "focus"
+  }
+}

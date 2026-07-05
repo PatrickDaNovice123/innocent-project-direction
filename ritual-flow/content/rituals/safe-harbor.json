@@ -1,0 +1,42 @@
+{
+  "id": "safe-harbor",
+  "title": "Safe Harbor",
+  "goal": "Create a gentle container",
+  "category": "anxiety-relief",
+  "yogaPoses": [
+    "Constructive Rest",
+    "Reclined Bound Angle",
+    "Supported Twist",
+    "Savasana"
+  ],
+  "breathwork": "Hand-on-Heart Breath",
+  "cannabisProfile": "CBD or balanced profile with body-first calm",
+  "terpenes": [
+    "Caryophyllene",
+    "Bisabolol"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 32,
+  "journalPrompt": "What would support feel like?",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "anxious",
+      "restless"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "grounded",
+      "relaxed"
+    ],
+    "category": "anxiety-relief"
+  }
+}

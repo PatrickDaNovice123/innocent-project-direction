@@ -1,0 +1,42 @@
+{
+  "id": "ground-and-glow",
+  "title": "Ground and Glow",
+  "goal": "Come back to the room",
+  "category": "anxiety-relief",
+  "yogaPoses": [
+    "Mountain Pose",
+    "Child Pose",
+    "Supported Lunge",
+    "Supine Twist"
+  ],
+  "breathwork": "Five-Four-Three-Two-One Breath",
+  "cannabisProfile": "CBD-forward profile with calming terpene support",
+  "terpenes": [
+    "Linalool",
+    "Caryophyllene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 24,
+  "journalPrompt": "Name five steady things around you.",
+  "premium": false,
+  "tags": {
+    "moods": [
+      "anxious",
+      "restless"
+    ],
+    "energyRange": [
+      1,
+      3
+    ],
+    "painFriendly": true,
+    "experience": [
+      "beginner",
+      "intermediate"
+    ],
+    "feelings": [
+      "grounded",
+      "relaxed"
+    ],
+    "category": "anxiety-relief"
+  }
+}

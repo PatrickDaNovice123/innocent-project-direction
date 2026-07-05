@@ -1,0 +1,42 @@
+{
+  "id": "one-thing",
+  "title": "One Thing",
+  "goal": "Return to essentials",
+  "category": "focus",
+  "yogaPoses": [
+    "Mountain Pose",
+    "Chair Pose",
+    "Warrior I",
+    "Tree Pose"
+  ],
+  "breathwork": "Equal Breathing",
+  "cannabisProfile": "Clear-headed profile with gentle uplifting notes",
+  "terpenes": [
+    "Pinene",
+    "Limonene"
+  ],
+  "playlistUrl": "https://open.spotify.com/",
+  "durationMinutes": 16,
+  "journalPrompt": "What one thing matters most now?",
+  "premium": true,
+  "tags": {
+    "moods": [
+      "restless",
+      "heavy"
+    ],
+    "energyRange": [
+      2,
+      4
+    ],
+    "painFriendly": false,
+    "experience": [
+      "intermediate",
+      "advanced"
+    ],
+    "feelings": [
+      "focused",
+      "grounded"
+    ],
+    "category": "focus"
+  }
+}
